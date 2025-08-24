@@ -1,0 +1,20 @@
+import random
+
+# Generate 10 random numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+print(random_numbers)
+
+# Shuffle a list of fruits
+fruits = ["apple", "banana", "orange", "grape", "kiwi"]
+random.shuffle(fruits)
+print(fruits)
+
+# Create a random password with 8 characters
+characters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890!@#$%^&*"
+password = "".join(random.choices(characters, k=8))
+print(password)
+
+# Select a random element from a list
+colors = ["red", "blue", "green", "yellow", "purple"]
+random_color = random.choice(colors)
+print(random_color)
